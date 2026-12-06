@@ -1,0 +1,14 @@
+# MATLAB temporary & autosave files
+*.asv
+*.m~
+*.mlapp~
+slprj/
+*.mex*
+
+# Dataset (decommenta se i file .mat sono troppo pesanti per Git)
+# data/*.mat
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
