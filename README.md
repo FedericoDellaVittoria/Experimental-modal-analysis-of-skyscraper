@@ -19,10 +19,9 @@ This repository is divided as follows:
 
 ## Repository Structure
 
-- partA/ — MATLAB scripts and functions for the analytical model, FRF synthesis, `lsqnonlin` curve fitting, and cantilever beam mode shape reconstruction.
-- partB/ — MATLAB scripts and functions for canopy FRF processing, damping estimation, FEM mesh interpolation, and MAC/CoMAC evaluation.
-- data/ — input .mat datasets (e.g., FRF_H1, punti_laser, Connectivity, modal_output).
-- docs/Report.pdf — full project report.
+- partA/ — MATLAB scripts and functions for the analytical model, FRF synthesis, curve fitting, and cantilever beam mode shape reconstruction.
+- partB/ — MATLAB scripts, functions and input .mat dataset (e.g., FRF_H1, punti_laser, Connectivity, modal_output) for canopy FRF processing, damping estimation, FEM mesh interpolation, and MAC/CoMAC evaluation.
+- docs/EMA_report.pdf — full project report.
 
 ## Authors
 
